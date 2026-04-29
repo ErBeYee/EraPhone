@@ -1,0 +1,38 @@
+.indoregion-wrapper {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.region-group {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.region-group label {
+  font-size: 13px;
+  font-weight: 600;
+  color: #555;
+}
+
+.region-group select {
+  padding: 10px 12px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  font-size: 14px;
+  background: white;
+  cursor: pointer;
+  outline: none;
+  transition: border-color 0.2s;
+}
+
+.region-group select:focus {
+  border-color: #2d89ef;
+}
+
+.region-group select:disabled {
+  background: #f5f5f5;
+  cursor: not-allowed;
+  color: #aaa;
+}

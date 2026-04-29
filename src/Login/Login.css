@@ -1,0 +1,166 @@
+.login-page {
+  display: flex;
+  height: 100vh;
+  font-family: "Segoe UI", sans-serif;
+  background: #0b1220;
+}
+
+.login-left {
+  flex: 1;
+  background: url("https://images.unsplash.com/photo-1511707171634-5f897ff02aa9")
+    center/cover no-repeat;
+
+  position: relative;
+}
+
+
+.login-form h5 {
+  margin-top: 18px;
+  text-align: center;
+  font-size: 14px;
+  font-weight: 400;
+  color: #6b7280;
+}
+
+.login-form h5 span {
+  margin-left: 6px;
+  color: #ffffff;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.login-form h5 span:hover {
+  color: #abc1ff;
+  text-decoration: underline;
+}
+
+
+.login-overlay {
+  position: absolute;
+  inset: 0;
+
+  background: linear-gradient(
+    135deg,
+    rgba(16, 2, 49, 0.85),
+    rgba(15, 23, 42, 0.9)
+  );
+
+  color: #e5e7eb;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+
+  padding: 60px;
+}
+
+.login-overlay h1 {
+  font-size: 40px;
+  margin-bottom: 10px;
+}
+
+.login-overlay p {
+  font-size: 16px;
+  opacity: 0.9;
+  max-width: 300px;
+}
+.login-right {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  background: #0b1220;
+}
+.login-form {
+  width: 500px;
+  background: #111827;
+  padding: 30px;
+
+  border-radius: 16px;
+  border: 1px solid rgba(255,255,255,0.08);
+
+  box-shadow: 0 10px 30px rgba(0,0,0,0.4);
+}
+.login-title {
+  text-align: center;
+  margin-bottom: 20px;
+
+  color: #e5e7eb;
+}
+.login-group {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 15px;
+}
+
+.login-group label {
+  margin-bottom: 5px;
+  font-size: 14px;
+
+  color: #94a3b8;
+}
+.login-group input {
+  padding: 10px 12px;
+  border-radius: 10px;
+  border: 1px solid #e5e7eb;
+
+  outline: none;
+  transition: 0.2s;
+}
+.login-group input {
+  padding: 10px 12px;
+
+  border-radius: 10px;
+  border: 1px solid rgba(255,255,255,0.08);
+
+  background: #0f172a;
+  color: #e5e7eb;
+
+  outline: none;
+  transition: 0.2s;
+}
+.login-group input:focus {
+  border-color: #4f46e5;
+  box-shadow: 0 0 0 3px rgba(79,70,229,0.25);
+}
+.login-btn {
+  width: 100%;
+  padding: 10px;
+
+  border: none;
+  border-radius: 10px;
+
+  background: linear-gradient(135deg, #6366f1, #4f46e5);
+  color: white;
+
+  cursor: pointer;
+  margin-top: 10px;
+
+  transition: 0.25s;
+}
+
+.login-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 20px rgba(99,102,241,0.3);
+}
+.btn-kembali {
+  width: 100%;
+  padding: 10px;
+
+  border: none;
+  border-radius: 10px;
+
+  background: #1f2937;
+  color: #e5e7eb;
+
+  cursor: pointer;
+  margin-top: 10px;
+
+  transition: 0.25s;
+}
+
+.btn-kembali:hover {
+  background: #374151;
+}
